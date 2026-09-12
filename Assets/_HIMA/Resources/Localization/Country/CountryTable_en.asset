@@ -1,0 +1,803 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: CountryTable_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 367c81e151b7ab844b38fc75be5236df, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 563385040896
+    m_Localized: Afghanistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566848
+    m_Localized: Albania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566849
+    m_Localized: Algeria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566850
+    m_Localized: Andorra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761152
+    m_Localized: Angola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761153
+    m_Localized: Antigua and Barbuda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761154
+    m_Localized: Argentina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761155
+    m_Localized: Armenia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761156
+    m_Localized: Australia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761157
+    m_Localized: Austria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761158
+    m_Localized: Azerbaijan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761159
+    m_Localized: Bahamas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761160
+    m_Localized: Bahrain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761161
+    m_Localized: Bangladesh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761162
+    m_Localized: Barbados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761163
+    m_Localized: Belarus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761164
+    m_Localized: Belgium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761165
+    m_Localized: Belize
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761166
+    m_Localized: Benin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761167
+    m_Localized: Bhutan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761168
+    m_Localized: Bolivia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761169
+    m_Localized: Bosnia and Herzegovina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761170
+    m_Localized: Botswana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761171
+    m_Localized: Brazil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761172
+    m_Localized: Brunei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761173
+    m_Localized: Bulgaria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761174
+    m_Localized: Burkina Faso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761175
+    m_Localized: Burundi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761176
+    m_Localized: Cabo Verde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761177
+    m_Localized: Cambodia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761178
+    m_Localized: Cameroon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761179
+    m_Localized: Canada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761180
+    m_Localized: Central African Republic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761181
+    m_Localized: Chad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761182
+    m_Localized: Chile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761183
+    m_Localized: China
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761184
+    m_Localized: Colombia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761185
+    m_Localized: Comoros
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761186
+    m_Localized: Congo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761187
+    m_Localized: Democratic Republic of the Congo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761188
+    m_Localized: Costa Rica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761189
+    m_Localized: "C\xF4te d'Ivoire"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761190
+    m_Localized: Croatia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761191
+    m_Localized: Cuba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761192
+    m_Localized: Cyprus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761193
+    m_Localized: Czechia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761194
+    m_Localized: Denmark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761195
+    m_Localized: Djibouti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761196
+    m_Localized: Dominica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761197
+    m_Localized: Dominican Republic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761198
+    m_Localized: Ecuador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761199
+    m_Localized: Egypt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761200
+    m_Localized: El Salvador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761201
+    m_Localized: Equatorial Guinea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761202
+    m_Localized: Eritrea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761203
+    m_Localized: Estonia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761204
+    m_Localized: Eswatini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761205
+    m_Localized: Ethiopia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761206
+    m_Localized: Fiji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761207
+    m_Localized: Finland
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761208
+    m_Localized: France
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761209
+    m_Localized: Gabon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761210
+    m_Localized: Gambia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761211
+    m_Localized: Georgia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761212
+    m_Localized: Germany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761213
+    m_Localized: Ghana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761214
+    m_Localized: Greece
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761215
+    m_Localized: Grenada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761216
+    m_Localized: Guatemala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761217
+    m_Localized: Guinea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761218
+    m_Localized: Guinea-Bissau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761219
+    m_Localized: Guyana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761220
+    m_Localized: Haiti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761221
+    m_Localized: Honduras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761222
+    m_Localized: Hungary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761223
+    m_Localized: Iceland
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761224
+    m_Localized: India
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761225
+    m_Localized: Indonesia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761226
+    m_Localized: Iran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761227
+    m_Localized: Iraq
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761228
+    m_Localized: Ireland
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761229
+    m_Localized: Israel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761230
+    m_Localized: Italy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761231
+    m_Localized: Jamaica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955456
+    m_Localized: Japan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955457
+    m_Localized: Jordan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955458
+    m_Localized: Kazakhstan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955459
+    m_Localized: Kenya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955460
+    m_Localized: Kiribati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955461
+    m_Localized: North Korea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955462
+    m_Localized: South Korea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955463
+    m_Localized: Kuwait
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955464
+    m_Localized: Kyrgyzstan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955465
+    m_Localized: Laos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955466
+    m_Localized: Latvia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955467
+    m_Localized: Lebanon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955468
+    m_Localized: Lesotho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955469
+    m_Localized: Liberia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955470
+    m_Localized: Libya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955471
+    m_Localized: Liechtenstein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955472
+    m_Localized: Lithuania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955473
+    m_Localized: Luxembourg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955474
+    m_Localized: Madagascar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955475
+    m_Localized: Malawi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955476
+    m_Localized: Malaysia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955477
+    m_Localized: Maldives
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955478
+    m_Localized: Mali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955479
+    m_Localized: Malta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955480
+    m_Localized: Marshall Islands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955481
+    m_Localized: Mauritania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955482
+    m_Localized: Mauritius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955483
+    m_Localized: Mexico
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955484
+    m_Localized: Micronesia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955485
+    m_Localized: Moldova
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955486
+    m_Localized: Monaco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955487
+    m_Localized: Mongolia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955488
+    m_Localized: Montenegro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955489
+    m_Localized: Morocco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955490
+    m_Localized: Mozambique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955491
+    m_Localized: Myanmar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955492
+    m_Localized: Namibia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955493
+    m_Localized: Nauru
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955494
+    m_Localized: Nepal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955495
+    m_Localized: Netherlands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955496
+    m_Localized: New Zealand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955497
+    m_Localized: Nicaragua
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955498
+    m_Localized: Niger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955499
+    m_Localized: Nigeria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955500
+    m_Localized: North Macedonia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955501
+    m_Localized: Norway
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955502
+    m_Localized: Oman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955503
+    m_Localized: Pakistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955504
+    m_Localized: Palau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955505
+    m_Localized: Palestine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955506
+    m_Localized: Panama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955507
+    m_Localized: Papua New Guinea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955508
+    m_Localized: Paraguay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955509
+    m_Localized: Peru
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955510
+    m_Localized: Philippines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955511
+    m_Localized: Poland
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955512
+    m_Localized: Portugal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955513
+    m_Localized: Qatar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955514
+    m_Localized: Romania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955515
+    m_Localized: Russia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955516
+    m_Localized: Rwanda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955517
+    m_Localized: Saint Kitts and Nevis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955518
+    m_Localized: Saint Lucia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955519
+    m_Localized: Saint Vincent and the Grenadines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955520
+    m_Localized: Samoa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955521
+    m_Localized: San Marino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955522
+    m_Localized: "S\xE3o Tom\xE9 and Pr\xEDncipe"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955523
+    m_Localized: Saudi Arabia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955524
+    m_Localized: Senegal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955525
+    m_Localized: Serbia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955526
+    m_Localized: Seychelles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955527
+    m_Localized: Sierra Leone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955528
+    m_Localized: Singapore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955529
+    m_Localized: Slovakia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955530
+    m_Localized: Slovenia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955531
+    m_Localized: Solomon Islands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955532
+    m_Localized: Somalia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955533
+    m_Localized: South Africa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955534
+    m_Localized: South Sudan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955535
+    m_Localized: Spain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955536
+    m_Localized: Sri Lanka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955537
+    m_Localized: Sudan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955538
+    m_Localized: Suriname
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955539
+    m_Localized: Sweden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955540
+    m_Localized: Switzerland
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955541
+    m_Localized: Syria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955542
+    m_Localized: Tajikistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955543
+    m_Localized: Tanzania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955544
+    m_Localized: Thailand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955545
+    m_Localized: Timor-Leste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955546
+    m_Localized: Togo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955547
+    m_Localized: Tonga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955548
+    m_Localized: Trinidad and Tobago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955549
+    m_Localized: Tunisia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955550
+    m_Localized: "T\xFCrkiye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955551
+    m_Localized: Turkmenistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955552
+    m_Localized: Tuvalu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955553
+    m_Localized: Uganda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955554
+    m_Localized: Ukraine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955555
+    m_Localized: United Arab Emirates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955556
+    m_Localized: United Kingdom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955557
+    m_Localized: United States
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955558
+    m_Localized: Uruguay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955559
+    m_Localized: Uzbekistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955560
+    m_Localized: Vanuatu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955561
+    m_Localized: Vatican City
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955562
+    m_Localized: Venezuela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955563
+    m_Localized: Vietnam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955564
+    m_Localized: Yemen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955565
+    m_Localized: Zambia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955566
+    m_Localized: Zimbabwe
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

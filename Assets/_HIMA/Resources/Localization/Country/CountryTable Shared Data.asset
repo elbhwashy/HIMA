@@ -1,0 +1,808 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: CountryTable Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: CountryTable
+  m_TableCollectionNameGuidString: 367c81e151b7ab844b38fc75be5236df
+  m_Entries:
+  - m_Id: 563385040896
+    m_Key: AF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566848
+    m_Key: AL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566849
+    m_Key: DZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563439566850
+    m_Key: AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761152
+    m_Key: AO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761153
+    m_Key: AG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761154
+    m_Key: AR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761155
+    m_Key: AM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761156
+    m_Key: AU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761157
+    m_Key: AT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761158
+    m_Key: AZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761159
+    m_Key: BS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761160
+    m_Key: BH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761161
+    m_Key: BD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761162
+    m_Key: BB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761163
+    m_Key: BY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761164
+    m_Key: BE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761165
+    m_Key: BZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761166
+    m_Key: BJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761167
+    m_Key: BT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761168
+    m_Key: BO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761169
+    m_Key: BA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761170
+    m_Key: BW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761171
+    m_Key: BR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761172
+    m_Key: BN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761173
+    m_Key: BG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761174
+    m_Key: BF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761175
+    m_Key: BI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761176
+    m_Key: CV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761177
+    m_Key: KH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761178
+    m_Key: CM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761179
+    m_Key: CA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761180
+    m_Key: CF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761181
+    m_Key: TD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761182
+    m_Key: CL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761183
+    m_Key: CN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761184
+    m_Key: CO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761185
+    m_Key: KM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761186
+    m_Key: CG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761187
+    m_Key: CD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761188
+    m_Key: CR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761189
+    m_Key: CI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761190
+    m_Key: HR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761191
+    m_Key: CU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761192
+    m_Key: CY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761193
+    m_Key: CZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761194
+    m_Key: DK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761195
+    m_Key: DJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761196
+    m_Key: DM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761197
+    m_Key: DO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761198
+    m_Key: EC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761199
+    m_Key: EG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761200
+    m_Key: SV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761201
+    m_Key: GQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761202
+    m_Key: ER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761203
+    m_Key: EE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761204
+    m_Key: SZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761205
+    m_Key: ET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761206
+    m_Key: FJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761207
+    m_Key: FI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761208
+    m_Key: FR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761209
+    m_Key: GA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761210
+    m_Key: GM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761211
+    m_Key: GE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761212
+    m_Key: DE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761213
+    m_Key: GH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761214
+    m_Key: GR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761215
+    m_Key: GD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761216
+    m_Key: GT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761217
+    m_Key: GN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761218
+    m_Key: GW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761219
+    m_Key: GY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761220
+    m_Key: HT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761221
+    m_Key: HN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761222
+    m_Key: HU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761223
+    m_Key: IS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761224
+    m_Key: IN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761225
+    m_Key: ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761226
+    m_Key: IR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761227
+    m_Key: IQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761228
+    m_Key: IE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761229
+    m_Key: IL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761230
+    m_Key: IT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563443761231
+    m_Key: JM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955456
+    m_Key: JP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955457
+    m_Key: JO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955458
+    m_Key: KZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955459
+    m_Key: KE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955460
+    m_Key: KI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955461
+    m_Key: KP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955462
+    m_Key: KR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955463
+    m_Key: KW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955464
+    m_Key: KG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955465
+    m_Key: LA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955466
+    m_Key: LV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955467
+    m_Key: LB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955468
+    m_Key: LS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955469
+    m_Key: LR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955470
+    m_Key: LY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955471
+    m_Key: LI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955472
+    m_Key: LT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955473
+    m_Key: LU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955474
+    m_Key: MG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955475
+    m_Key: MW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955476
+    m_Key: MY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955477
+    m_Key: MV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955478
+    m_Key: ML
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955479
+    m_Key: MT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955480
+    m_Key: MH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955481
+    m_Key: MR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955482
+    m_Key: MU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955483
+    m_Key: MX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955484
+    m_Key: FM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955485
+    m_Key: MD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955486
+    m_Key: MC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955487
+    m_Key: MN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955488
+    m_Key: ME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955489
+    m_Key: MA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955490
+    m_Key: MZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955491
+    m_Key: MM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955492
+    m_Key: NA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955493
+    m_Key: NR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955494
+    m_Key: NP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955495
+    m_Key: NL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955496
+    m_Key: NZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955497
+    m_Key: NI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955498
+    m_Key: NE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955499
+    m_Key: NG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955500
+    m_Key: MK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955501
+    m_Key: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955502
+    m_Key: OM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955503
+    m_Key: PK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955504
+    m_Key: PW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955505
+    m_Key: PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955506
+    m_Key: PA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955507
+    m_Key: PG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955508
+    m_Key: PY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955509
+    m_Key: PE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955510
+    m_Key: PH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955511
+    m_Key: PL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955512
+    m_Key: PT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955513
+    m_Key: QA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955514
+    m_Key: RO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955515
+    m_Key: RU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955516
+    m_Key: RW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955517
+    m_Key: KN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955518
+    m_Key: LC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955519
+    m_Key: VC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955520
+    m_Key: WS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955521
+    m_Key: SM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955522
+    m_Key: ST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955523
+    m_Key: SA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955524
+    m_Key: SN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955525
+    m_Key: RS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955526
+    m_Key: SC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955527
+    m_Key: SL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955528
+    m_Key: SG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955529
+    m_Key: SK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955530
+    m_Key: SI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955531
+    m_Key: SB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955532
+    m_Key: SO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955533
+    m_Key: ZA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955534
+    m_Key: SS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955535
+    m_Key: ES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955536
+    m_Key: LK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955537
+    m_Key: SD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955538
+    m_Key: SR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955539
+    m_Key: SE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955540
+    m_Key: CH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955541
+    m_Key: SY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955542
+    m_Key: TJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955543
+    m_Key: TZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955544
+    m_Key: TH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955545
+    m_Key: TL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955546
+    m_Key: TG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955547
+    m_Key: TO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955548
+    m_Key: TT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955549
+    m_Key: TN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955550
+    m_Key: TR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955551
+    m_Key: TM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955552
+    m_Key: TV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955553
+    m_Key: UG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955554
+    m_Key: UA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955555
+    m_Key: AE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955556
+    m_Key: GB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955557
+    m_Key: US
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955558
+    m_Key: UY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955559
+    m_Key: UZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955560
+    m_Key: VU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955561
+    m_Key: VA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955562
+    m_Key: VE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955563
+    m_Key: VN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955564
+    m_Key: YE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955565
+    m_Key: ZM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563447955566
+    m_Key: ZW
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1013806031133999256
+  references:
+    version: 2
+    RefIds:
+    - rid: 1013806031133999256
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1789033283128
